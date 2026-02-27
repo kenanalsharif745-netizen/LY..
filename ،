@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LY | هـ$.ـاكات روبلوكس المباشرة</title>
+    <style>
+        :root { --neon: #00ff00; --bg: #050505; --card: #111; }
+        body { background-color: var(--bg); color: white; font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0; text-align: center; }
+        
+        /* الهيدر الفخم */
+        header { padding: 80px 20px; background: radial-gradient(circle, #1a1a1a 0%, #000 100%); border-bottom: 2px solid var(--neon); box-shadow: 0 0 25px rgba(0, 255, 0, 0.2); }
+        h1 { color: var(--neon); font-size: 5rem; margin: 0; letter-spacing: 10px; text-shadow: 0 0 20px var(--neon); }
+        .sub { color: #888; font-size: 1.2rem; margin-top: 10px; letter-spacing: 2px; }
+
+        .container { max-width: 1100px; margin: auto; padding: 50px 20px; }
+        
+        /* عناوين الأقسام */
+        .section-title { font-size: 2.2rem; color: var(--neon); margin: 60px 0 30px; text-align: right; border-right: 6px solid var(--neon); padding-right: 20px; }
+
+        /* شبكة الكروت */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        
+        .card { background: var(--card); border: 1px solid #222; border-radius: 25px; padding: 30px; transition: 0.5s; position: relative; }
+        .card:hover { border-color: var(--neon); transform: translateY(-15px); box-shadow: 0 15px 40px rgba(0, 255, 0, 0.1); }
+        
+        .card h3 { font-size: 1.8rem; margin: 15px 0; color: #fff; }
+        .card p { color: #888; font-size: 1rem; line-height: 1.6; margin-bottom: 30px; }
+        
+        /* زر التحميل المباشر (يدعم رسالة التثبيت) */
+        .btn { display: block; background: var(--neon); color: #000; padding: 15px; text-decoration: none; border-radius: 15px; font-weight: bold; font-size: 1.2rem; transition: 0.3s; }
+        .btn:hover { background: #00cc00; box-shadow: 0 0 25px var(--neon); transform: scale(1.03); }
+
+        footer { padding: 60px; color: #333; border-top: 1px solid #111; margin-top: 100px; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>LY</h1>
+    <div class="sub">المصدر الأول للتحميل المباشر بدون اختصار روابط</div>
+</header>
+
+<div class="container">
+
+    <!-- قسم iOS (أيفون وأيباد) -->
+    <div class="section-title">قسم الـ iOS (iPhone/iPad)</div>
+    <div class="grid">
+        <div class="card">
+            <h3>Delta iOS</h3>
+            <p>تثبيت مباشر للأيباد والأيفون. اضغط تثبيت وستظهر لك رسالة النظام فوراً.</p>
+            <!-- استبدل الرابط أدناه بالرابط الذي نسخته من موقعهم (itms-services://) -->
+            <a href="رابط_الـ_itms_المباشر_هنا" class="btn">تثبيت مباشر للأيباد 📲</a>
+        </div>
+        <div class="card">
+            <h3>Skipx iOS</h3>
+            <p>نسخة سريعة جداً ومستقرة للأجهزة اللوحية.</p>
+            <a href="رابط_الـ_itms_المباشر_هنا" class="btn">تثبيت مباشر للأيباد 📲</a>
+        </div>
+    </div>
+
+    <!-- قسم الأندرويد -->
+    <div class="section-title">قسم الـ Android</div>
+    <div class="grid">
+        <div class="card">
+            <h3>Codex APK</h3>
+            <p>تحميل مباشر لملف الـ APK وتثبيته فوراً على جهازك.</p>
+            <a href="رابط_تحميل_الـ_apk_هنا" download class="btn">تحميل مباشر APK 📥</a>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    &copy; 2024 LY TEAM - ALL RIGHTS RESERVED
+</footer>
+
+</body>
+</html>
+
